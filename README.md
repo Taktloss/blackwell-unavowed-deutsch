@@ -1,4 +1,4 @@
-# Deutsche Fan-Übersetzungen: Blackwell, Unavowed, Technobabylon, Resonance, Hob's Barrow, Shardlight
+# Deutsche Fan-Übersetzungen: Blackwell, Unavowed, Technobabylon, Resonance, Hob's Barrow, Shardlight, Gemini Rue
 
 Inoffizielle deutsche Übersetzungen für Adventures von **Wadjet Eye Games**:
 
@@ -10,10 +10,11 @@ Inoffizielle deutsche Übersetzungen für Adventures von **Wadjet Eye Games**:
 | [`Resonance_Deutsch_2026-12-25.zip`](../../releases/download/v2026.12.25/Resonance_Deutsch_2026-12-25.zip) | Resonance |
 | [`HobsBarrow_Deutsch_2026-12-25.zip`](../../releases/download/v2026.12.25/HobsBarrow_Deutsch_2026-12-25.zip) | The Excavation of Hob's Barrow |
 | [`Shardlight_Deutsch_2026-12-25.zip`](../../releases/download/v2026.12.25/Shardlight_Deutsch_2026-12-25.zip) | Shardlight |
+| [`GeminiRue_Deutsch_Text_2026-12-25.zip`](../../releases/download/v2026.12.25/GeminiRue_Deutsch_Text_2026-12-25.zip) | Gemini Rue (deutscher Steam-Text, repariert und ergänzt) |
 
 **➡ Download: Paket in der Tabelle anklicken oder [alle Releases ansehen](../../releases)**
 
-Jedes Paket enthält pro Spiel einen Ordner `Deutsch-Patch` mit der Übersetzung (`Deutsch.tra`),
+Jedes Paket enthält pro Spiel einen Ordner `Deutsch-Patch` mit der Übersetzung (`Deutsch.tra`, bei Gemini Rue `German.tra`),
 bei Bedarf Schriften mit Umlauten und ß sowie Installations- und Deinstallationsskripten für Windows und Linux / Steam Deck.
 Die Sprachausgabe bleibt englisch, mit deutschen Untertiteln.
 
@@ -25,14 +26,16 @@ Die Sprachausgabe bleibt englisch, mit deutschen Untertiteln.
    **Linux / Steam Deck:** im Ordner `Deutsch-Patch` `sh install.sh` ausführen.
 4. Spiel starten.
 
-Deinstallation: `uninstall.bat` bzw. `sh uninstall.sh`. Ersetzte Dateien werden vorher in `Deutsch-backup` gesichert.
+Bei Gemini Rue heißt die Sprache **German**. Falls der Text englisch ist, dort in den Optionen im Spiel umstellen.
+
+Deinstallation: `uninstall.bat` bzw. `sh uninstall.sh`. Ersetzte Dateien werden vorher in `Deutsch-backup` (Gemini Rue: `German-backup`) gesichert.
 Ausführliche Anleitung: `ANLEITUNG.txt` im Paket.
 
 Bei Technobabylon, Resonance und Hob's Barrow bitte immer das Skript benutzen und nicht von Hand kopieren: Es passt
 zusätzlich Texte bzw. Buchstabenbilder an, und zwar aus deiner eigenen Spieldatei. Nach einem Update dieser Spiele
 zuerst deinstallieren, dann neu installieren.
 
-> **Windows:** Bei den vier Paketen vom 25.12.2026 ist die Installation bisher nur unter Linux getestet. Rückmeldungen sind willkommen.
+> **Windows:** Bei den Paketen vom 25.12.2026 ist die Installation bisher nur unter Linux getestet. Rückmeldungen sind willkommen.
 
 > **Wichtig:** Blackwell Unbound und Blackwell Convergence haben intern dieselbe Spielkennung.
 > Jeden Patch nur in den Ordner des richtigen Spiels installieren.
